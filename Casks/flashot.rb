@@ -4,9 +4,9 @@
 cask "flashot" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.7.3"
-  sha256 arm:   "e7704d3b09c8374bf12eb526922dc249dca254519f7664aae83f1f90d1ead398",
-         intel: "f0bf6cd49ae9227423b44cf115b8ff8b2e9916bab91d2f7bcb1e7ddb65996644"
+  version "0.7.6"
+  sha256 arm:   "5e94386f83e32e6ff62c5a0c8eedcaf29a6a950f85ef1fd0b576e1db21398914",
+         intel: "afc75ef972af56039cbccf9d492dacb690e506d4d39e4d11fd4ee343922dedad"
 
   url "https://github.com/poneding/flashot/releases/download/v#{version}/Flashot_#{version}_#{arch}.dmg",
       verified: "github.com/poneding/flashot/"
